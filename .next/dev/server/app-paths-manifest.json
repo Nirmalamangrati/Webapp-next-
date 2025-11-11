@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/QuoteBox/page": "app/QuoteBox/page.js",
+  "/Product/page": "app/Product/page.js",
+  "/Contact/page": "app/Contact/page.js"
+}
